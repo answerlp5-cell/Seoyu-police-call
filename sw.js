@@ -2,10 +2,11 @@
    GitHub Pages 프로젝트 경로(/Seoyu-police-call/)에서도 동작하도록 모든 경로는 상대경로를 사용합니다.
 
    v4: 문서(navigate) 요청을 네트워크 우선으로 바꿔, 새 버전이 배포되면
-       홈 화면 앱에서도 다음 실행/새로고침 때 바로 최신 index.html이 보이게 합니다. */
+       홈 화면 앱에서도 다음 실행/새로고침 때 바로 최신 index.html이 보이게 합니다.
+   v5: 낮잠·밥·양치·정리 멘트 재작성 + iOS 음성 재생 안정화 버전. */
 'use strict';
 
-var CACHE_NAME = 'seoyu-call-v4';
+var CACHE_NAME = 'seoyu-call-v5';
 var NAV_TIMEOUT = 3000; /* 문서 요청 네트워크 대기 한도(ms) – 느리면 곧바로 캐시로 폴백 */
 var APP_SHELL = [
   './',
